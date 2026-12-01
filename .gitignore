@@ -14,3 +14,11 @@ Thumbs.db
 # IDE
 .vs/
 *.user
+
+# Variables de entorno y secretos
+.env
+.env.local
+
+# Archivos temporales o dependencias dentro de .opencode
+.opencode/node_modules/
+.opencode/*.log
