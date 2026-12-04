@@ -22,3 +22,4 @@ Thumbs.db
 # Archivos temporales o dependencias dentro de .opencode
 .opencode/node_modules/
 .opencode/*.log
+AGENTS.md
